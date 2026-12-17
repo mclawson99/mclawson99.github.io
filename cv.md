@@ -33,7 +33,7 @@ jsarr:
 
 </div>
 
-[cv]: {{ site.url }}/cv.pdf "My CV."
+[cv]: {{ site.url }}/CV%20(6).pdf "My CV."
 
 [poloclub]: http://poloclub.gatech.edu "Polo Club of Data Science"
 [gt]: http://gatech.edu "Georgia Tech"

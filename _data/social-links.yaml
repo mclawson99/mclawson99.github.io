@@ -1,8 +1,8 @@
 - id: email
-  description: "mlawson18@gsu.edu"
+  description: "mlawson35@gatech.edu"
   color: "#515151"
   class: "fas fa-envelope icon"
-  url: "mailto:mlawson18@gsu.edu"
+  url: "mailto:mlawson35@gatech.edu"
   on-homepage: true
   cv-group: 1
 
@@ -41,7 +41,7 @@
   description: CV PDF
   color: "#ba2818"
   class: "far fa-file-pdf icon"
-  url: "/cv.pdf"
+  url: "/CV%20(6).pdf"
   on-homepage: false
   cv-group: 1
 
