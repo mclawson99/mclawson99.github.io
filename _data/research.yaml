@@ -1,12 +1,12 @@
 - title: "Food Access and Student Achievement: Evidence from Federal Summer Meal Programs"
-  status: "Job Market Paper"
+  status: "Under Review"
   draft-note: "Draft available upon request"
   pdf-url: 
   code-url:
   abstract: "Many of the 26 million U.S. children who rely on free or reduced-price meals at school lose reliable access to food when the summer begins. However, little evidence has emerged on how poor geographic food access affects student achievement in school. I study this question by leveraging within-child changes in distance to federally-funded summer meal sites and a student-level panel following 250,000 students per year in the metro-Atlanta area. I find that an additional mile of distance to the nearest meal site reduces student achievement by 1-3% of a standard deviation in reading and math, with the strongest effects for elementary-aged and low-income students. Approximately 80% of free/reduced-price meal eligible students live within 1 mile of a meal site, but reducing restrictions on where sites can locate does not affect access for the remaining 20%. Results point to summer meal programs as a cost-effective part of the U.S. social safety net."
 
 - title: "The Effect of Four-Day School Week Adoption on Teacher Retention and Sorting"
-  status: "Revise & Resubmit, Journal of Policy Analysis and Management"
+  status: "Minor Revisions, Journal of Policy Analysis and Management"
   pdf-url: https://edworkingpapers.com/ai25-1372
   code-url:
   abstract: "As teacher shortages worsen across the U.S., many school districts have implemented a unique solution to attract and retain effective teachers: switching from the traditional five-day school week to a four-day school week (4DSW). I use 17 years of teacher-level employment data from Texas in a difference-in-differences analysis to examine whether the 4DSW truly affects teacher retention and sorting across districts. I also introduce Google's PageRank algorithm as a revealed preference measure of school district attractiveness, ranking districts based on how teachers change workplaces over time in a network analysis. I find that the 4DSW decreases turnover by 2.7 percentage points (p.p.). This effect drives a 5.2 percentile increase in the statewide attractiveness rank of adopting districts, from the 39th to the 44th percentile. Districts with a four-day week also see a 5.1 p.p. increase in the share of entering teachers coming from other districts, suggesting substitution away from first-time teachers and those from outside the Texas public school system during hiring. However, the 4DSW causes no change in measures of PageRank that capture attractiveness to teachers in other districts, and has no effect on the experience or education levels of incoming cohorts of teachers."
@@ -15,10 +15,10 @@
         url: "https://www.edweek.org/leadership/do-4-day-school-weeks-attract-and-retain-better-teachers-what-the-largest-study-yet-says/2026/01"
 
 - title: "Removing Barriers to College Credits: Where and for Whom AP Exam Fee Waivers Work"
-  status: "Revise & Resubmit, Economics of Education Review"
-  pdf-url: https://edworkingpapers.com/sites/default/files/ai25-1345.pdf
+  status: "Economics of Education Review (2026)"
+  pdf-url: https://www.sciencedirect.com/science/article/abs/pii/S0272775726000798
   code-url: 
-  abstract: "Do policies that broaden educational access also foster success? We study this question by analyzing North Carolina’s universal Advanced Placement (AP) exam fee waiver policy. Using student-course level administrative data, we exploit within-student variation on a sample of students who took multiple AP courses to estimate the policy's effect on exam participation (access) and pass rates (success). We find that the fee waivers significantly increased exam participation but had no overall effect on the pass rate for these enrollees. This, however, masks a robust 3 percentage point increase in the pass rates among low-SES students. We also find imprecise but suggestive evidence of gains among underrepresented minorities (non-Asian and non-White). A complementary analysis, leveraging the full sample of AP courses, shows that fee waivers had the greatest impact in courses where predicted financial barriers to exam participation were highest, and that the policy's benefits far exceed its cost. Finally, our results help reconcile the seemingly disparate findings from prior work on AP exam funding."
+  abstract: "We study the effects of North Carolina’s Advanced Placement (AP) exam fee-waiver policy on exam participation and potential college-credit attainment conditional on AP enrollment. Using student-course level administrative data, we first exploit within-student variation among students enrolled in multiple AP courses during both pre- and post-waiver periods. We find that fee waivers increased exam participation by 2.1 percentage points but did not significantly increase the share of AP enrollments yielding an exam score of 3 or higher, a common threshold for college-credit eligibility. This average null, however, masks a 3-percentage-point increase in the share of low-SES AP enrollments yielding a score of 3 or higher, narrowing the baseline attainment gap by 15 percent. Using the full sample of AP enrollments and a difference-in-differences framework, we then show that enrollments with the lowest predicted exam-taking propensity absent the waiver experienced the largest gains in both exam participation and potential college-credit attainment, suggesting that universal fee waivers generate larger benefits where barriers to AP exam participation are most likely to bind. Under illustrative assumptions, our welfare calculations indicate that the policy’s benefits far exceed its costs."
   coauthors: "with Toufiq Rahman"
   media-coverage:
       - label: "Fordham Institute"
@@ -31,17 +31,13 @@
   coauthors: "with Tim Sass"
   abstract: "The effect of remote learning on student performance has been a frequent topic of research and discussion in the aftermath of the COVID-19 pandemic, yet little is known about the impact of remote instruction on the performance of teachers. This study documents how relative effectiveness of teachers changed when moving from in-person to remote instruction and analyzes the characteristics of teachers associated with greater relative effectiveness during remote instruction. Using matched student/teacher-level data from three large metro-Atlanta school districts, we estimate teacher value-added models to measure the association between teacher characteristics and a teacher's relative contribution to test score growth before and during the period of virtual instruction in the 2020–21 school year. We find evidence of increased variation in overall teacher effectiveness during remote instruction, driven largely by changes in the relative performance of early elementary (K–2) and middle school teachers. Veteran teachers appear relatively more effective in virtual instruction than their less-experienced peers, with less-experienced teachers performing relatively worse regardless of in-person teaching ability. Finally, we find that the very best in-person teachers are more likely to experience large declines in relative effectiveness when shifting to remote instruction compared with a baseline period with in-person instruction."
 
-- title: "The Effect of Intensive Intervention for Children with Incarcerated Parents"
+- title: "The Academic Effects of Intensive Intervention for Children with Incarcerated Parents"
   status: "In Progress"
   coauthors: "with Lindsey Bullinger and David Phillips"
 
-- title: "Gains, Losses, and Stickiness in Public Finance: Evidence from School Tax Referenda"
+- title: "Do School-Based Health Centers Affect Juvenile Crime and Delinquency?"
   status: "In Progress"
-  coauthors: "with Toufiq Rahman"
-
-- title: "The Academic Effects of Rental Assistance for Students"
-  status: "In Progress"
-  coauthors: "with Thomas Goldring"
+  coauthors: "with Lindsey Bullinger, Hexuan Li, and Analisa Packham"
 
 - title: "Characterizing Teachers in State-Identified Schools"
   status: "Georgia Policy Labs Report"
